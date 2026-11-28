@@ -1,7 +1,7 @@
 STT,MASV, HOTEN,LOP
 1,SV001, Nguyen Van An, CNTT1
 2,SV002, Tran Thi Binh, CNTT1
-3,SV003, Le Van Cuong, CNTT2
+3,2400796, Vang A Phua, CNTT1
 4,SV004, Pham Thi Dung, CNTT2
 5,SV005, Hoang Van Em, CNTT3
 6,SV006, Nguyen Thi Hoa, CNTT3
