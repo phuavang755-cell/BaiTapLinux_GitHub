@@ -1,0 +1,8 @@
+SV001 Nguyen Van An CNTT1
+SV002 Tran Thi Binh CNTT1
+SV003 Le Van Cuong CNTT2
+SV004 Pham Thi Dung CNTT2
+SV005 Hoang Van Em CNTT3
+SV006 Nguyen Thi Hoa CNTT3
+SV007 Tran Van Hung CNTT1
+SV008 Le Thi Lan CNTT2
